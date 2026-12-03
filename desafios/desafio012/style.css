@@ -54,7 +54,7 @@ a:hover{
 
 section p{
     padding-top: 10vh;
-    padding-bottom: 10vh;
+    padding-bottom:10vh;
     line-height: 2em;
     padding-left: 30px;
     font-family: var(--fonte3);
@@ -72,6 +72,8 @@ section p{
     color: white;
     background-color: rgb(63, 63, 63);
     padding: 20px;
+    box-shadow: inset 6px 6px 13px rgba(0, 0, 0, 0.322) ;
+    background-size: cover;
 }
 
 .imagem > p{
@@ -80,6 +82,7 @@ section p{
     background-color: rgba(0, 0, 0, 0.438);
     border-radius: 10px;
     box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.479);
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.281);
 }
 
 #img01{
